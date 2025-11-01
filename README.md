@@ -1,1 +1,1 @@
-# Manasa-and-Stones
+# Manasa-and-Stones This code calculates all possible values of the last stone in a sequence where each step can add either `a` or `b`, ensuring no duplicates using a `HashSet`. It then sorts these unique values and returns them as a list of integers.
